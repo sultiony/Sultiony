@@ -1,15 +1,14 @@
 # Hey, I’m Sultiony 💕
-**AI Explorer · Software Creator · Filmmaker**
+**Software Creator · Filmmaker · Handcrafted Tech**
 
-I’m a creator from Saudi Arabia 🇸🇦. I like exploring new technology, building useful tools, and developing creative ideas into real projects.
+I’m a creator based in Saudi Arabia 🇸🇦 exploring the space where technology and creativity meet. I choose to keep my work pure and human-made rather than relying on AI—focusing on building useful tools and turning original ideas into real projects from scratch.
 
 ### 🗺️ What I’m Exploring
 
-- 🤖 **AI and local AI** — Experimenting with AI tools, local models, and ways to make creative workflows more useful.
-- 🛠️ **Software and tools** — Building and exploring apps, developer tools, and productivity projects.
-- 🎬 **Filmmaking** — Developing cinematic ideas, stories, and original video projects.
-- 🎨 **Animation and visual storytelling** — Exploring ways to bring characters, worlds, and stories to life.
-- 🌱 **Learning by building** — Trying new ideas, improving my skills, and sharing projects as they grow.
+- ✨ **Pure, Human-Made Craft** — Choosing to build, code, and create organically without relying on AI.
+- 🛠️ **Software & Dev Tools** — Building apps, utilities, and productivity projects from scratch.
+- 🎬 **Filmmaking & Animation** — Developing cinematic stories, 3D worlds, and original visual projects.
+- 🌱 **Learning by Building** — Testing new ideas, leveling up my skills, and sharing projects as they grow.
 
 ### 💻 Tools
 
@@ -19,23 +18,11 @@ I’m a creator from Saudi Arabia 🇸🇦. I like exploring new technology, bui
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)
 
 ### 🎯 My Approach
 
-> **Stay curious. Keep experimenting. Make ideas real.**
-
-I’m interested in the space where technology and creativity meet, and I use projects to learn what’s possible.
-
-### ⚡ A Little More About Me
-
-- 🇸🇦 Based in Saudi Arabia.
-- 🤖 Interested in AI, automation, and local AI tools.
-- 🎥 Inspired by filmmaking, animation, and cinematic storytelling.
-- 🛠️ I enjoy making software and experimenting with new tools.
+> **Stay curious. Keep it pure. Make ideas real.**
 
 ---
 
-More projects and experiments coming soon.
-
-**Thanks for visiting! ⭐**
+More projects and experiments coming soon. **Thanks for visiting! ⭐**
